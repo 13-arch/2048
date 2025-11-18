@@ -1,0 +1,12 @@
+.cell{
+    background-color: aquamarine;
+    width: 60px;
+    height: 60px;
+    margin: 0;
+    border: 1px solid blue;
+}
+#game{
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px;
+}
